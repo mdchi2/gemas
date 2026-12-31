@@ -348,15 +348,15 @@
         <div class="filter-desc">Promedio mensual último año (Revenue 1y / 12) en USD</div>
         <div class="filter-input-row">
           <span>$</span>
-          <input type="number" id="minRevenue" value="3000000" step="500000" min="0" />
+          <input type="number" id="minRevenue" value="1000000" step="500000" min="0" />
         </div>
       </div>
 
       <div class="filter-card">
         <h3>2) Reparte <span class="filter-badge">Prom. mensual 1y</span></h3>
-        <div class="filter-desc">Qué parte del promedio mensual vuelve al holder (mín. 40%)</div>
+        <div class="filter-desc">Qué parte del promedio mensual vuelve al holder (mín. 20%)</div>
         <div class="filter-input-row">
-          <input type="number" id="minShare" value="40" step="5" min="0" max="100" />
+          <input type="number" id="minShare" value="20" step="5" min="0" max="100" />
           <span>%</span>
         </div>
       </div>
@@ -436,7 +436,7 @@
   <script>
     const state = {
       rows: [],
-      sortKey: 'holders30d',
+      sortKey: 'revMonthlyAvg1y',
       sortDir: 'desc'
     };
 
@@ -657,8 +657,8 @@
 
     els.btnRefresh.addEventListener('click', loadData);
     els.btnReset.addEventListener('click', () => {
-      els.minRevenue.value = 3000000;
-      els.minShare.value = 40;
+      els.minRevenue.value = 1000000;
+      els.minShare.value = 20;
       els.minYield.value = 5;
       els.includeNoDilution.checked = true;
       els.searchInput.value = '';
