@@ -1,0 +1,20 @@
+hacer archivo index.html
+
+listado de criptomonedas
+de la fuente defillama
+
+1) Gana:    cuanto dinero gana el protocolo (ordenar descendente)                      promedio mensual ultimo año    minimo 1M
+            comparado con el ultimo mes en %
+2) Reparte: que parte de esos ingresos vuelve al holder como recompra, quemas y pagos  promedio mensual ultimo año    minimo 20%
+            comparado con el ultimo mes en %
+3) Rinde:   cuanto representa lo que reparte por año respecto al marketcap                                            minimo 5% anualizado
+4) Diluye:  tokens nuevos unlocks                                                                                     unlocks < devuelve a holders
+
+boton "❤️Donar❤️" y al hacer clic se dirija a https://sites.google.com/view/mariano-donar
+agregar by Mariano Damian
+
+
+
+
+
+
